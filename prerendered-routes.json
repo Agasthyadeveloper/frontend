@@ -23,6 +23,7 @@
     "/accounts/banking/history",
     "/accounts/banking/reconciliation",
     "/accounts/mts/chits",
+    "/accounts/mts/investments",
     "/accounts/mts/loans",
     "/accounts/product-ledger-mapping",
     "/accounts/reports/balance-sheet",
