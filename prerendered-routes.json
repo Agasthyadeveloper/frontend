@@ -97,6 +97,7 @@
     "/login",
     "/login-app",
     "/manage-accounts",
+    "/manage-site",
     "/manual-journals",
     "/manual-journals/new",
     "/marketing-add-goals",
